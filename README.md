@@ -1,8 +1,8 @@
 # 🚪 NINE DOORS DOWN — Flood-Clock Escape Room: 9 Chambers, 27 Locks, 18 Tools, 6 Cipher Dials
 
 [![make.fun bounty](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![make.fun rank](https://make.fun/badge/best-escape-room-game-20261221-1600/rank/zeroxfive05/nine-doors-down-escape-room.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![make.fun reward](https://make.fun/badge/best-escape-room-game-20261221-1600/reward/zeroxfive05/nine-doors-down-escape-room.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun rank](https://make.fun/badge/best-escape-room-game-20261221-1600/zeroxfive05/nine-doors-down-escape-room/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun reward](https://make.fun/badge/best-escape-room-game-20261221-1600/zeroxfive05/nine-doors-down-escape-room/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 
 **The twist: the FLOOD CLOCK.** You are locked in a drowned brass vault and the
 water is rising on a 12-minute clock. There is no pause in the flood — but
